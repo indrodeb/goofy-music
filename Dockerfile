@@ -1,4 +1,3 @@
-
 FROM node:20-bookworm AS build
 RUN apt-get update && apt-get install -y unzip python3 make g++ && rm -rf /var/lib/apt/lists/*
 WORKDIR /src
